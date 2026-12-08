@@ -1,0 +1,6 @@
+{
+  "meta-monitor-manager.c": "5fa2dda92e430dc9bc46de0f6e25465ab2538980b80287a538a05fc9e003363f",
+  "meta-monitor-config-manager.c": "fa72eb4a10a78ca8c1a728e6712308ab93569f62798937a9f9b07e295de88380",
+  "meta-monitor-config-manager.h": "702270a666c3c6f428ea118284c9d825bdde6234ef8351ac483bb843ccef5c2b",
+  "meta-monitor-config-utils.c": "a22d1b6552bd7eb1fc56dc52acf73fd603f21979775871ef7c40f74b432eccda"
+}

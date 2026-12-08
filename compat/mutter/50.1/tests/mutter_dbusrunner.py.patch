@@ -1,0 +1,27 @@
+--- a/src/tests/mutter_dbusrunner.py
++++ b/src/tests/mutter_dbusrunner.py
+@@ -347,6 +347,24 @@
+             os.environ[env_dir] = directory
+             print('Setup', env_dir, 'as', directory, file=sys.stderr)
+ 
++        if os.getenv('MUTTER_GUARD_TEST_ENABLE') == '1':
++            if args.no_isolate_dirs:
++                raise RuntimeError(
++                    'Guard tests require isolated directories'
++                )
++
++            guard_dir = os.path.join(
++                test_root, 'xdg_config_home', 'mutter-guard'
++            )
++
++            os.makedirs(guard_dir, exist_ok=True)
++
++            with open(os.path.join(guard_dir, 'enabled'), 'w'):
++                pass
++
++            print('Mutter Guard: test marker created',
++                  file=sys.stderr)
++
+         return run_test_mocked(klass, rest,
+                                launch=args.launch,
+                                bind_sockets=True,

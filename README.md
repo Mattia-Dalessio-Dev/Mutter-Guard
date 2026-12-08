@@ -107,6 +107,30 @@ Normal package upgrades are not blocked. A newer stock package replaces
 the patched version, making the marker inert. Revalidate before reinjecting
 on a new version.
 
+## Ubuntu support
+
+Mutter Guard has also been live-validated on Ubuntu 26.04.1 LTS
+with Mutter 50.1-0ubuntu2.5 and GNOME Shell 50.1.
+
+| Component | Validated configuration |
+|---|---|
+| Native package | 50.1-0ubuntu2.5+guard2 |
+| GPU | Intel HD Graphics 520 |
+| Session | GNOME Wayland |
+| Regression suite executions | 35 passed |
+| Live virtual monitor hotplug events | 8 successful |
+| Compositor restarts during live tests | 0 |
+
+The Ubuntu integration retains distribution-specific patches and
+includes a version-specific verification lifecycle correction.
+
+Persistent and dynamic virtual monitors, fractional scaling,
+disabled-monitor preservation and explicit DisplayControl
+configuration changes were successfully tested.
+
+See [Ubuntu build and validation documentation](packaging/ubuntu/50.1-0ubuntu2.5/README.md)
+for build instructions, rollback requirements and known limitations.
+
 ## Limitations
 
 Other Mutter versions and distributions require validation.

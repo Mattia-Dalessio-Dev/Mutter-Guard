@@ -1,0 +1,19 @@
+--- a/src/backends/meta-monitor-manager.c
++++ b/src/backends/meta-monitor-manager.c
+@@ -556,6 +556,16 @@
+ 
+   if (!manager_class->apply_monitors_config (manager, config, method, error))
+     return FALSE;
++
++  /*
++   * MUTTER_GUARD_VERIFY_NO_LIVE_MUTATION
++   *
++   * Verification does not establish the candidate's
++   * logical monitors. Do not update live monitor
++   * state until the configuration is actually applied.
++   */
++  if (method == META_MONITORS_CONFIG_METHOD_VERIFY)
++    return TRUE;
+ 
+   g_list_foreach (manager->monitors,
+                   (GFunc) meta_monitor_update_current_mode,

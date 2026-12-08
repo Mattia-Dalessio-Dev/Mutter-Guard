@@ -20,3 +20,9 @@ monitors.xml
 packages.lock
 *.pem
 *.key
+/tests/geometry/test-reconcile
+/tests/policy/test-placement
+*.deb
+*.ddeb
+*.buildinfo
+*.changes
