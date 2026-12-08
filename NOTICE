@@ -1,0 +1,9 @@
+Mutter Guard is an unofficial experimental project modifying GNOME Mutter.
+It is not affiliated with GNOME or CachyOS.
+
+Upstream: https://gitlab.gnome.org/GNOME/mutter
+Distribution packaging: https://github.com/CachyOS/CachyOS-PKGBUILDS
+
+Original copyrights and applicable upstream GPL licensing terms remain in effect.
+Development was substantially assisted by ChatGPT. Compilation, deployment
+and physical hardware validation were performed by the project maintainer.
